@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Jeremy Encinas 👋
 
-<!--
-**JeremySED/JeremySED** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering & AI student at **SENATI** (Lima, Peru), focused on **Backend Development**, **Data**, and **Applied Deep Learning**.
 
-Here are some ideas to get you started:
+- 🔬 **Current Research:** Co-authoring a spatio-temporal seismic forecasting paper (LACCEI) using hybrid **ConvLSTM** neural networks on the IGP historical catalog (1960–2025).
+- 💻 **Core Stack:** `Python` · `Java` · `Spring Boot` · `SQL (MySQL / PostgreSQL)` · `TensorFlow / Keras` · `OpenCV` · `Git`
+- 🌐 **Languages:** Spanish (Native) · English (B2+ / Upper-Intermediate)
+- 🎯 **Looking for:** Pre-professional internships in Software Engineering, Backend, Data, or AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeremy-encinas/)
